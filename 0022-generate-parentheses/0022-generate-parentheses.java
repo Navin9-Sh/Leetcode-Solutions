@@ -1,6 +1,6 @@
 class Solution {
-    static ArrayList<String> res;
-    public static void printParanthesis(int open,int close,int n,String s){
+    ArrayList<String> res;
+    public void printParanthesis(int open,int close,int n,String s){
         if(s.length()==2*n){
             res.add(s);
             return;
